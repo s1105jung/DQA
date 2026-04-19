@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /tmp)",
+      "Bash(npx --yes mcp-server-ollama --help)",
+      "Bash(npm show:*)",
+      "Bash(pip --version)",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell.exe:*)",
+      "WebSearch",
+      "mcp__ollama__list_models",
+      "mcp__ollama__implement_code",
+      "Bash(npm install:*)",
+      "Read(//c/Users/boash/AppData/Local/Programs/Python/**)",
+      "Bash(ls /c/Python*/python.exe)",
+      "Read(//c/Users/boash/AppData/Local/Microsoft/WindowsApps/**)",
+      "Bash(export PATH=\"/c/Users/boash/AppData/Local/Programs/Python/Python313:$PATH\")",
+      "Bash(export PATH=\"/c/Users/boash/AppData/Local/Programs/Python/Python313:/c/Users/boash/AppData/Local/Programs/Python/Python313/Scripts:$PATH\")",
+      "Bash(python -m venv venv)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm i:*)"
+    ]
+  }
+}
